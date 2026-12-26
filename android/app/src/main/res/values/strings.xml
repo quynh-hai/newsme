@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Newme - AI News &amp; Digest</string>
+    <string name="title_activity_main">Newme - AI News &amp; Digest</string>
+    <string name="package_name">com.newme.newsapp</string>
+    <string name="custom_url_scheme">com.newme.newsapp</string>
+</resources>

@@ -1,0 +1,4 @@
+# app-ads.txt for Newme News Aggregator
+# Replace the publisher ID with your official Google AdMob publisher ID
+# Example:
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

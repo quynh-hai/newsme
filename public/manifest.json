@@ -1,0 +1,26 @@
+{
+  "name": "Newme - Tin tức Cá nhân hóa & Tóm tắt AI",
+  "short_name": "Newme",
+  "description": "Ứng dụng tin tức cá nhân hóa 100% Client-side, tóm tắt bài viết 500 từ, bảo mật quyền riêng tư và đọc offline.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "categories": ["news", "magazines", "productivity"],
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

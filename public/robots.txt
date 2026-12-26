@@ -1,0 +1,10 @@
+# Robots.txt for Newme News Aggregator
+User-agent: *
+Allow: /
+Allow: /privacy
+Allow: /sources
+Allow: /bookmarks
+Allow: /settings
+
+# Sitemap
+Sitemap: https://newme.app/sitemap.xml
